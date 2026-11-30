@@ -12,6 +12,11 @@ You can find my publication history on different platforms:
 *Underlined names below indicate supervised PhD students and postdocs.*
 
 ## 2026
+
+- **November 2026** — **Phantom memories: how the matter-density PDF records a phantom-crossing expansion history in VCDM**\
+  Antonio De Felice, <u>Lina Castiblanco</u>, Alexander Gallego Cadavid, Pedro M. Ibarbo-Perlaza, J. Bayron Orjuela-Quintana, Jose L. Palacios-Córdoba, Cora Uhlemann, Jack Zidich (alphabetic after first two authors)\
+  [arXiv:2611.35574](https://arxiv.org/abs/2611.35574), submitted to *JCAP*
+
 - **November 2026** — **SBi3PCF: cosmology with Dark Energy Survey Year 3 cosmic shear**\
 <u>David Gebauer</u>, Anik Halder, Zhengyangguang Gong, Cora Uhlemann\
 [arXiv:2611.05367](https://arxiv.org/abs/2611.05367), submitted to *JCAP*
